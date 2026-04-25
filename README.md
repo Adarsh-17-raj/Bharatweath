@@ -1,20 +1,11 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# BharatWealth - Interactive AI Application
+**Developed by Adarsh Raj**
 
-# Run and deploy your AI Studio app
+A full-stack AI-integrated web application, focusing on making stock market easy for normal people.
 
-This contains everything you need to run your app locally.
+## 🛠 Tech Stack
+* **Frontend:** React, Vite, Tailwind CSS
+* **Backend/Integration:** Java (Spring Boot) / Node.js
+* **AI Engine:** Google Gemini API via AI Studio
+* **Database/Hosting:** Firebase
 
-View your app in AI Studio: https://ai.studio/apps/7cb48da0-3f1a-4b90-be64-1ebd44264a8b
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
